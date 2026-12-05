@@ -3,9 +3,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/banner-light.svg" />
-  <img alt="Flash IQ — Classroom Flashcards & Spaced Repetition for Android and Web" src="docs/assets/banner-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/hero-light.svg" />
+  <img alt="Flash IQ — Classroom Flashcards & Spaced Repetition for Android and Web" src="docs/assets/hero-light.svg" width="100%" />
 </picture>
 
 <br />
