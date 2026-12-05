@@ -5,7 +5,7 @@ The desktop version of Flash IQ. It uses the **same Firebase project** as the An
 ## 1. One-time setup
 
 ### Install Node.js
-You already have it (v26). On another computer, install the LTS from <https://nodejs.org>.
+Install the current LTS release (Node.js 20+) from <https://nodejs.org>.
 
 ### Register a Web app in Firebase
 The Android app's `google-services.json` doesn't work in a browser, so the web app needs its own registration:

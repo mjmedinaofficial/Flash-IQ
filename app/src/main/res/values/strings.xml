@@ -1,5 +1,5 @@
 <resources>
     <string name="app_name">Flash IQ</string>
-    <string name="app_description">Flash IQ is a flashcard app for classrooms. Teachers build decks and assign them; students study with spaced repetition, quizzes and daily goals.</string>
+    <string name="app_description">Flash IQ is a cross-platform classroom flashcard app for Android and Web. Teachers build and assign decks; students master them with Leitner spaced repetition, quizzes, streaks, and home-screen widgets.</string>
     <string name="widget_description">Review a flashcard from your decks</string>
 </resources>
