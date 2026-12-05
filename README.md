@@ -3,9 +3,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/hero-light.svg" />
-  <img alt="Flash IQ — Classroom Flashcards & Spaced Repetition for Android and Web" src="docs/assets/hero-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-v2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/hero-v2-light.svg" />
+  <img alt="Flash IQ — Classroom Flashcards & Study Platform for Android and Web" src="docs/assets/hero-v2-light.svg" width="100%" />
 </picture>
 
 <br />
@@ -21,7 +21,6 @@
 <p align="center">
   <a href="#overview"><strong>Overview</strong></a> ·
   <a href="#features"><strong>Features</strong></a> ·
-  <a href="#spaced-repetition"><strong>Spaced Repetition</strong></a> ·
   <a href="#architecture"><strong>Architecture</strong></a> ·
   <a href="#tech-stack"><strong>Tech Stack</strong></a> ·
   <a href="#getting-started"><strong>Getting Started</strong></a> ·
@@ -36,9 +35,9 @@
 
 ## ✨ Overview
 
-**Flash IQ** is a modern, cross-platform classroom flashcard and spaced-repetition study ecosystem built natively for **Android** (Kotlin & Jetpack Compose) and **Web** (React, TypeScript & Vite), unified by **Firebase Authentication** and **Cloud Firestore**.
+**Flash IQ** is a modern, cross-platform classroom flashcard and study ecosystem built natively for **Android** (Kotlin & Jetpack Compose) and **Web** (React, TypeScript & Vite), unified by **Firebase Authentication** and **Cloud Firestore**.
 
-Designed around real classroom workflows, teachers curate subject decks, import spreadsheet material, organize students into class sections, and assign cards in a single tap. Students master assigned material across phone and browser through tactile swipe cards, a **5-box Leitner spaced-repetition engine**, auto-generated **multiple-choice quizzes**, **daily goals & streaks**, **scheduled reminders**, and a glanceable **Android home-screen widget**—backed by offline-first caching so study sessions continue seamlessly without an internet connection.
+Designed around real classroom workflows, teachers curate subject decks, import spreadsheet material, organize students into class sections, and assign cards in a single tap. Students master assigned material across phone and browser through tactile swipe cards, **smart review scheduling**, auto-generated **multiple-choice quizzes**, **daily goals & streaks**, **scheduled reminders**, and a glanceable **Android home-screen widget**—backed by offline-first caching so study sessions continue seamlessly without an internet connection.
 
 <table>
   <tr>
@@ -49,8 +48,8 @@ Designed around real classroom workflows, teachers curate subject decks, import 
     </td>
     <td width="25%" align="center" valign="top">
       <br />
-      <strong>🧠 5-Box Leitner SRS</strong>
-      <p>Adaptive review intervals grow from <code>1 day</code> to <code>30 days</code> right before forgetting.</p>
+      <strong>🎯 Quizzes &amp; Mastery</strong>
+      <p>Swipe-to-sort flashcards, auto-generated multiple-choice quizzes, daily goals, and streaks.</p>
     </td>
     <td width="25%" align="center" valign="top">
       <br />
@@ -77,7 +76,7 @@ Designed around real classroom workflows, teachers curate subject decks, import 
       <h3>🎓 Student Study Experience</h3>
       <ul>
         <li><strong>Tactile Flashcard Sorting</strong> — Tap (or press <kbd>Space</kbd>) to flip, swipe right for <em>Know</em>, and swipe left for <em>Still learning</em>.</li>
-        <li><strong>Multiple-Choice Quizzes</strong> — Auto-generated 4-choice quizzes built dynamically from deck answers that feed directly into SRS mastery.</li>
+        <li><strong>Multiple-Choice Quizzes</strong> — Auto-generated 4-choice quizzes built dynamically from deck answers to test retention and track mastery.</li>
         <li><strong>Targeted Study Modes</strong> — Filter by <strong>Due Today</strong>, <strong>All Cards</strong>, <strong>Still Learning</strong>, <strong>Starred</strong>, or <strong>Shuffle</strong>, and pin priority decks.</li>
         <li><strong>Daily Goals &amp; Streaks</strong> — Configurable daily targets (<code>10</code>, <code>20</code>, <code>30</code>, or <code>50</code> cards/day) with consecutive-day streak tracking.</li>
         <li><strong>Hints &amp; Visual Cards</strong> — Optional progressive hints and inline card imagery on both study and quiz views.</li>
@@ -116,34 +115,6 @@ Designed around real classroom workflows, teachers curate subject decks, import 
 
 ---
 
-<a id="spaced-repetition"></a>
-
-## 🧠 Leitner Spaced Repetition
-
-Every study swipe and quiz answer updates the student's per-card **Leitner Box** (`0–5`), scheduling reviews right before memory decay while keeping daily workloads manageable:
-
-```mermaid
-flowchart LR
-    New["🃏 Box 0 · Today"] -->|"Know ✓"| B1["📦 Box 1 · 1d"]
-    B1 -->|"Know ✓"| B2["📦 Box 2 · 3d"]
-    B2 -->|"Know ✓"| B3["📦 Box 3 · 7d"]
-    B3 -->|"Know ✓"| B4["📦 Box 4 · 14d"]
-    B4 -->|"Know ✓"| B5["🏆 Box 5 · 30d"]
-
-    B1 & B2 & B3 & B4 & B5 -.->|"Still Learning ✗"| New
-```
-
-| Stage | Leitner Box | Next Review Interval | Trigger |
-| :--- | :---: | :---: | :--- |
-| **Learning / Reset** | `Box 0` | **Same day** (`+0d`) | New card or marked *Still learning* / missed in quiz |
-| **Short-Term** | `Box 1` | **1 day** (`+1d`) | 1st consecutive *Know* / correct answer |
-| **Reinforcing** | `Box 2` | **3 days** (`+3d`) | 2nd consecutive *Know* / correct answer |
-| **Consolidating** | `Box 3` | **7 days** (`+7d`) | 3rd consecutive *Know* / correct answer |
-| **Long-Term** | `Box 4` | **14 days** (`+14d`) | 4th consecutive *Know* / correct answer |
-| **Mastered** | `Box 5` | **30 days** (`+30d`) | 5th+ consecutive *Know* / correct answer |
-
----
-
 <a id="architecture"></a>
 
 ## 🏗️ Architecture & Real-Time Sync
@@ -166,7 +137,7 @@ flowchart TB
 
         subgraph WebApp["💻 Web App (React + TypeScript + Vite)"]
             ReactUI["React Pages & UI Kit"]
-            Store["Reactive Store & SRS Engine"]
+            Store["Reactive Store & Progress Engine"]
             IDB["localStorage & IndexedDB Cache"]
             ReactUI --> Store
             Store <--> IDB
@@ -194,7 +165,7 @@ flowchart TB
 | `subjects` | `{subjectId}` | `title`, `description`, `color`, `icon`, `dueDate`, `createdAt` | Subject decks, visual styling & optional deadlines |
 | `flashcards` | `{cardId}` | `subjectId`, `question`, `answer`, `hint`, `imageData`, `assignedUserIds`, `order` | Individual flashcards, media & student assignments |
 | `groups` | `{groupId}` | `name`, `memberIds`, `createdAt` | Classroom sections for batch deck assignment |
-| `progress` | `{uid}` | `json` (`known`, `starred`, `pinned`, `days`, `srs`, `goal`, `todayCount`), `updatedAt` | Cross-device Leitner SRS state, streaks & daily goals |
+| `progress` | `{uid}` | `json` (`known`, `starred`, `pinned`, `days`, `srs`, `goal`, `todayCount`), `updatedAt` | Cross-device study progress, streaks & daily goals |
 
 </details>
 
@@ -219,7 +190,7 @@ flowchart TB
 | Email/Password Auth & Role Routing (`ADMIN` / `STUDENT`) | ✅ | ✅ |
 | Deck Creation, Card Images, Hints & Student Preview | ✅ | ✅ |
 | Class Groups & CSV Import / Export | ✅ | ✅ |
-| Swipe Flashcards, Leitner 5-Box SRS & Multiple-Choice Quiz | ✅ | ✅ |
+| Swipe Flashcards, Study Modes & Multiple-Choice Quiz | ✅ | ✅ |
 | Daily Study Goals, Streaks & Offline Mode | ✅ | ✅ |
 | Light / Dark / Automatic Theme, Accent Colors & Text Scaling | ✅ | ✅ |
 | Home-Screen Flashcard Widget & Scheduled Daily Notifications | ✅ | — |
@@ -234,7 +205,7 @@ Flash-IQ/
 ├── app/                                       # Native Android application (Kotlin + Jetpack Compose)
 │   └── src/main/
 │       ├── java/com/example/prelimproject/
-│       │   ├── models/                        # Domain models, Firestore repositories & SRS/Group ViewModels
+│       │   ├── models/                        # Domain models, Firestore repositories & Progress/Group ViewModels
 │       │   ├── navigation/                    # Compose NavHost, transitions & Firebase setup guard
 │       │   ├── platform/                      # Home-screen AppWidget, AlarmManager reminders & connectivity
 │       │   ├── screens/                       # Onboarding, Auth, Student, Admin, Study, Quiz & Settings UI
@@ -243,7 +214,7 @@ Flash-IQ/
 ├── web/                                       # Companion Web application (React + TypeScript + Vite)
 │   ├── public/                                # Vector app mark (favicon.svg) & static assets
 │   ├── src/
-│   │   ├── data/                              # Firestore real-time store & synced Leitner SRS engine
+│   │   ├── data/                              # Firestore real-time store & synced study progress engine
 │   │   ├── pages/                             # Auth, Onboarding, Settings, Student & Admin routes
 │   │   └── ui/                                # Shared UI component kit & animated backgrounds
 │   └── README.md                              # Web-specific setup & Firebase Hosting deployment guide
@@ -312,8 +283,8 @@ Flash-IQ/
 | Mode | Key | Action |
 | :--- | :---: | :--- |
 | **Study Session** | <kbd>Space</kbd> | Flip current flashcard |
-| **Study Session** | <kbd>→</kbd> | Mark card as **Know** (advance Leitner box) |
-| **Study Session** | <kbd>←</kbd> | Mark card as **Still learning** (reset to Box 0) |
+| **Study Session** | <kbd>→</kbd> | Mark card as **Know** |
+| **Study Session** | <kbd>←</kbd> | Mark card as **Still learning** |
 | **Study Session** | <kbd>H</kbd> | Reveal card hint |
 | **Study Session** | <kbd>S</kbd> | Star or unstar current card |
 | **Study Session** | <kbd>Esc</kbd> | Exit study session |
