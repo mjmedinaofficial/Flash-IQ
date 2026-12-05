@@ -1,1 +1,0 @@
-"""LeptoShield source package."""

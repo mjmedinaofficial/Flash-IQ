@@ -17,6 +17,10 @@ class FlashcardViewModel(
         repository.save(card)
     }
 
+    suspend fun saveAll(cards: List<Flashcard>): Result<Unit> = runCatching {
+        if (cards.isNotEmpty()) repository.saveAll(cards)
+    }
+
     suspend fun delete(cardId: String): Result<Unit> = runCatching {
         repository.delete(cardId)
     }

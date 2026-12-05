@@ -11,7 +11,9 @@ object FlashcardFactory {
         assignedUserIds: List<String> = emptyList(),
         hint: String = "",
         id: String = newId(),
-        createdAt: Long = System.currentTimeMillis()
+        createdAt: Long = System.currentTimeMillis(),
+        imageData: String = "",
+        order: Long = createdAt
     ): Flashcard = Flashcard(
         id = id,
         subjectId = subjectId,
@@ -19,11 +21,14 @@ object FlashcardFactory {
         answer = answer,
         assignedUserIds = assignedUserIds,
         hint = hint,
-        createdAt = createdAt
+        createdAt = createdAt,
+        imageData = imageData,
+        order = order
     )
 
     fun fromDocument(document: DocumentSnapshot): Flashcard? {
         if (!document.exists()) return null
+        val createdAt = document.getLong(Keys.CREATED_AT) ?: 0L
         return Flashcard(
             id = document.id,
             subjectId = document.getString(Keys.SUBJECT_ID) ?: return null,
@@ -32,7 +37,9 @@ object FlashcardFactory {
             assignedUserIds = (document.get(Keys.ASSIGNED_USER_IDS) as? List<*>)
                 ?.filterIsInstance<String>() ?: emptyList(),
             hint = document.getString(Keys.HINT) ?: "",
-            createdAt = document.getLong(Keys.CREATED_AT) ?: 0L
+            createdAt = createdAt,
+            imageData = document.getString(Keys.IMAGE) ?: "",
+            order = document.getLong(Keys.ORDER) ?: createdAt
         )
     }
 
@@ -42,6 +49,8 @@ object FlashcardFactory {
         Keys.ANSWER to card.answer,
         Keys.ASSIGNED_USER_IDS to card.assignedUserIds,
         Keys.HINT to card.hint,
-        Keys.CREATED_AT to card.createdAt
+        Keys.CREATED_AT to card.createdAt,
+        Keys.IMAGE to card.imageData,
+        Keys.ORDER to card.order
     )
 }

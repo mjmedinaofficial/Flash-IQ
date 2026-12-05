@@ -1,4 +1,5 @@
 <resources>
     <string name="app_name">Flash IQ</string>
-    <string name="app_description">Flash IQ is a student flashcard portal. Students sign in to review the flashcards assigned to them by subject, and administrators create, assign, edit, and delete flashcard sets for their students.</string>
+    <string name="app_description">Flash IQ is a flashcard app for classrooms. Teachers build decks and assign them; students study with spaced repetition, quizzes and daily goals.</string>
+    <string name="widget_description">Review a flashcard from your decks</string>
 </resources>

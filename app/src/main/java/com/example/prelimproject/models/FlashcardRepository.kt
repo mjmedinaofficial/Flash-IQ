@@ -26,6 +26,15 @@ class FlashcardRepository(
         collection.document(card.id).set(FlashcardFactory.toDocument(card)).await()
     }
 
+    /** Writes many cards in batches (Firestore allows 500 writes per batch). */
+    suspend fun saveAll(cards: List<Flashcard>) {
+        for (chunk in cards.chunked(450)) {
+            val batch = db.batch()
+            for (card in chunk) batch.set(collection.document(card.id), FlashcardFactory.toDocument(card))
+            batch.commit().await()
+        }
+    }
+
     suspend fun delete(cardId: String) {
         collection.document(cardId).delete().await()
     }

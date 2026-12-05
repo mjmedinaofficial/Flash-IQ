@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <defs>
+    <linearGradient id="bg" x1="18" y1="10" x2="90" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3D8BFF"/><stop offset=".55" stop-color="#5856D6"/><stop offset="1" stop-color="#8E3FE0"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="47" y1="41" x2="65" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3D8BFF"/><stop offset="1" stop-color="#7B3FE4"/>
+    </linearGradient>
+    <clipPath id="r"><rect x="18" y="18" width="72" height="72" rx="17"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect x="0" y="0" width="108" height="108" fill="url(#bg)"/>
+    <g transform="translate(-3 2)">
+      <g transform="translate(-3 -1) rotate(-14 54 56)"><rect x="37" y="34" width="34" height="44" rx="7" fill="#fff" fill-opacity=".35"/></g>
+      <g transform="rotate(7 56 56)">
+        <rect x="39" y="36.5" width="34" height="44" rx="7" fill="#1A0F5C" fill-opacity=".18"/>
+        <rect x="39" y="34" width="34" height="44" rx="7" fill="#fff"/>
+        <path d="M59.5 40.5 46.5 59H55L51.5 72.5 65.5 52.5H57Z" fill="url(#bolt)"/>
+      </g>
+    </g>
+    <path d="M73 23Q73.8 28.6 79.5 29.5 73.8 30.4 73 36 72.2 30.4 66.5 29.5 72.2 28.6 73 23Z" fill="#FFD60A"/>
+  </g>
+</svg>

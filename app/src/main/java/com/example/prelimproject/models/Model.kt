@@ -20,6 +20,13 @@ object Keys {
     const val ASSIGNED_USER_IDS = "assignedUserIds"
     const val HINT = "hint"
 
+    const val IMAGE = "imageData"
+    const val ORDER = "order"
+    const val ICON = "icon"
+    const val DUE_DATE = "dueDate"
+    const val NAME = "name"
+    const val MEMBER_IDS = "memberIds"
+
     const val CREATED_AT = "createdAt"
 }
 
@@ -42,7 +49,11 @@ data class Subject(
     val title: String,
     val description: String,
     val color: String = "#007AFF",
-    val createdAt: Long = System.currentTimeMillis()
+    val createdAt: Long = System.currentTimeMillis(),
+    /** Key into the deck icon set (see DeckIcons). */
+    val icon: String = "cards",
+    /** Due date in epoch millis, or 0 when the deck has no deadline. */
+    val dueDate: Long = 0L
 )
 
 data class Flashcard(
@@ -52,6 +63,18 @@ data class Flashcard(
     val answer: String,
     val assignedUserIds: List<String> = emptyList(),
     val hint: String = "",
+    val createdAt: Long = System.currentTimeMillis(),
+    /** Optional JPEG for the front of the card, base64-encoded (kept small to fit a Firestore doc). */
+    val imageData: String = "",
+    /** Position inside the deck; defaults to creation time so old cards keep their order. */
+    val order: Long = createdAt
+)
+
+/** A class section, used to assign decks to many students at once. */
+data class StudentGroup(
+    val id: String,
+    val name: String,
+    val memberIds: List<String> = emptyList(),
     val createdAt: Long = System.currentTimeMillis()
 )
 fun newId(): String = System.currentTimeMillis().toString()

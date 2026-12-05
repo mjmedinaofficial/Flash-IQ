@@ -13,13 +13,22 @@ class SubjectViewModel(
     val subjects: StateFlow<List<Subject>> =
         repository.observeAll().stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
 
-    suspend fun add(title: String, description: String): Result<Unit> = runCatching {
-        repository.add(title = title, description = description)
-    }.map { Unit }
-
-    suspend fun rename(id: String, title: String): Result<Unit> = runCatching {
-        repository.rename(id, title)
+    /** Creates a deck and returns its id. */
+    suspend fun add(
+        title: String,
+        description: String,
+        color: String = "#007AFF",
+        icon: String = "cards",
+        dueDate: Long = 0L
+    ): Result<String> = runCatching {
+        repository.add(SubjectFactory.create(title, description, color, icon = icon, dueDate = dueDate)).id
     }
+
+    suspend fun save(subject: Subject): Result<Unit> = runCatching {
+        repository.add(subject)
+        Unit
+    }
+
     suspend fun remove(id: String): Result<Unit> = runCatching {
         repository.delete(id)
     }

@@ -22,14 +22,10 @@ class SubjectRepository(
         awaitClose { registration.remove() }
     }
 
-    suspend fun add(title: String, description: String): Subject {
-        val subject = SubjectFactory.create(title = title, description = description)
+    /** Creates or overwrites a deck. */
+    suspend fun add(subject: Subject): Subject {
         collection.document(subject.id).set(SubjectFactory.toDocument(subject)).await()
         return subject
-    }
-
-    suspend fun rename(id: String, title: String) {
-        collection.document(id).update(Keys.TITLE, title).await()
     }
 
     suspend fun delete(id: String) {
