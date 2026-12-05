@@ -1,70 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
   <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F8FAFF"/>
-      <stop offset="55%" stop-color="#F3F5FF"/>
-      <stop offset="100%" stop-color="#F6F0FF"/>
-    </linearGradient>
-    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 60) rotate(25) scale(420 260)">
-      <stop offset="0%" stop-color="#3D8BFF" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#3D8BFF" stop-opacity="0"/>
+    <!-- Authentic Light AnimatedBackground glows (#007AFF, #AF52DE, #5856D6, #30B0C7) -->
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 90) rotate(20) scale(460 300)">
+      <stop offset="0%" stop-color="#007AFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#007AFF" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowPurple" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 310) rotate(-15) scale(420 260)">
-      <stop offset="0%" stop-color="#8E3FE0" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#8E3FE0" stop-opacity="0"/>
+    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(670 70) rotate(10) scale(420 280)">
+      <stop offset="0%" stop-color="#5856D6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#5856D6" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="iconBg" x1="64" y1="46" x2="136" y2="130" gradientUnits="userSpaceOnUse">
+    <radialGradient id="glowPurple" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 340) rotate(-18) scale(460 300)">
+      <stop offset="0%" stop-color="#AF52DE" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#AF52DE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 370) rotate(-10) scale(360 220)">
+      <stop offset="0%" stop-color="#30B0C7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#30B0C7" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Official Flash IQ App Icon gradients -->
+    <linearGradient id="iconBg" x1="52" y1="48" x2="120" y2="128" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#3D8BFF"/>
       <stop offset="55%" stop-color="#5856D6"/>
       <stop offset="100%" stop-color="#8E3FE0"/>
     </linearGradient>
-    <linearGradient id="boltGrad" x1="93" y1="75" x2="111" y2="106" gradientUnits="userSpaceOnUse">
+    <linearGradient id="boltGrad" x1="79" y1="75" x2="97" y2="104" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#3D8BFF"/>
       <stop offset="100%" stop-color="#7B3FE4"/>
     </linearGradient>
-    <linearGradient id="titleGrad" x1="64" y1="140" x2="360" y2="200" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0F172A"/>
-      <stop offset="65%" stop-color="#1E1B4B"/>
-      <stop offset="100%" stop-color="#4338CA"/>
-    </linearGradient>
-    <linearGradient id="accentBar" x1="772" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="miniIconBg" x1="568" y1="58" x2="588" y2="78" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#3D8BFF"/>
+      <stop offset="55%" stop-color="#5856D6"/>
       <stop offset="100%" stop-color="#8E3FE0"/>
     </linearGradient>
+
+    <!-- Exact Home.tsx .hero gradient -->
+    <linearGradient id="dueHeroGrad" x1="702" y1="80" x2="1026" y2="182" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E88FF"/>
+      <stop offset="100%" stop-color="#0051B3"/>
+    </linearGradient>
+    <linearGradient id="avatarGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A5ABB8"/>
+      <stop offset="100%" stop-color="#858994"/>
+    </linearGradient>
+
     <clipPath id="bannerClip">
-      <rect x="2" y="2" width="1196" height="376" rx="26"/>
+      <rect x="2" y="2" width="1196" height="416" rx="26"/>
     </clipPath>
     <clipPath id="appIconClip">
-      <rect x="64" y="52" width="72" height="72" rx="17"/>
+      <rect x="52" y="54" width="68" height="68" rx="16"/>
     </clipPath>
-    <filter id="cardShadow" x="800" y="148" width="380" height="224" filterUnits="userSpaceOnUse">
-      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E1B4B" flood-opacity="0.14"/>
+    <clipPath id="webWinClip">
+      <rect x="556" y="28" width="488" height="334" rx="18"/>
+    </clipPath>
+    <clipPath id="phoneClip">
+      <rect x="969" y="111" width="192" height="278" rx="24"/>
+    </clipPath>
+
+    <filter id="iconGlow" x="32" y="40" width="108" height="108" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#5856D6" flood-opacity="0.28"/>
+    </filter>
+    <filter id="webShadow" x="528" y="10" width="544" height="390" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#1E1B4B" flood-opacity="0.13"/>
+    </filter>
+    <filter id="phoneShadow" x="930" y="82" width="262" height="340" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="-6" dy="18" stdDeviation="18" flood-color="#0F172A" flood-opacity="0.22"/>
+    </filter>
+    <filter id="faceShadow" x="970" y="176" width="188" height="156" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.07"/>
     </filter>
   </defs>
 
-  <g clip-path="url(#bannerClip)">
-    <rect x="2" y="2" width="1196" height="376" rx="26" fill="url(#cardBg)"/>
-    <rect x="2" y="2" width="1196" height="376" fill="url(#glowBlue)"/>
-    <rect x="2" y="2" width="1196" height="376" fill="url(#glowPurple)"/>
+  <g clip-path="url(#bannerClip)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, system-ui, sans-serif">
+    <!-- Base iOS Light grouped background (#F2F2F7) + AnimatedBackground glows -->
+    <rect x="2" y="2" width="1196" height="416" rx="26" fill="#F2F2F7"/>
+    <rect x="2" y="2" width="1196" height="416" fill="url(#glowBlue)"/>
+    <rect x="2" y="2" width="1196" height="416" fill="url(#glowIndigo)"/>
+    <rect x="2" y="2" width="1196" height="416" fill="url(#glowPurple)"/>
+    <rect x="2" y="2" width="1196" height="416" fill="url(#glowTeal)"/>
 
-    <!-- Subtle grid accent on right -->
-    <g stroke="#4338CA" stroke-opacity="0.05" stroke-width="1">
-      <line x1="720" y1="0" x2="720" y2="380"/>
-      <line x1="800" y1="0" x2="800" y2="380"/>
-      <line x1="880" y1="0" x2="880" y2="380"/>
-      <line x1="960" y1="0" x2="960" y2="380"/>
-      <line x1="1040" y1="0" x2="1040" y2="380"/>
-      <line x1="1120" y1="0" x2="1120" y2="380"/>
-      <line x1="700" y1="76" x2="1200" y2="76"/>
-      <line x1="700" y1="152" x2="1200" y2="152"/>
-      <line x1="700" y1="228" x2="1200" y2="228"/>
-      <line x1="700" y1="304" x2="1200" y2="304"/>
+    <!-- Drifting frosted flashcards from AnimatedBackground.tsx -->
+    <g transform="translate(462 66) rotate(-12)">
+      <rect x="-30" y="-40" width="60" height="80" rx="11" fill="#FFFFFF" fill-opacity="0.6" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="1"/>
+      <rect x="-19" y="-11" width="38" height="5" rx="2.5" fill="#007AFF" fill-opacity="0.18"/>
+      <rect x="-19" y="2" width="25" height="5" rx="2.5" fill="#007AFF" fill-opacity="0.18"/>
+    </g>
+    <g transform="translate(508 358) rotate(14)">
+      <rect x="-26" y="-34" width="52" height="68" rx="10" fill="#FFFFFF" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="1"/>
+      <rect x="-16" y="-9" width="32" height="4.8" rx="2.4" fill="#5856D6" fill-opacity="0.18"/>
+      <rect x="-16" y="2" width="20" height="4.8" rx="2.4" fill="#5856D6" fill-opacity="0.18"/>
     </g>
 
-    <!-- Official Flash IQ App Icon -->
+    <!-- ==================== LEFT COLUMN: BRANDING ==================== -->
+    <g filter="url(#iconGlow)">
+      <rect x="52" y="54" width="68" height="68" rx="16" fill="#5856D6"/>
+    </g>
     <g clip-path="url(#appIconClip)">
-      <rect x="46" y="34" width="108" height="108" fill="url(#iconBg)"/>
-      <g transform="translate(43 36)">
+      <rect x="36" y="38" width="102" height="102" fill="url(#iconBg)"/>
+      <g transform="translate(33 40) scale(0.945)">
         <g transform="translate(-3 -1) rotate(-14 54 56)">
           <rect x="37" y="34" width="34" height="44" rx="7" fill="#FFFFFF" fill-opacity="0.35"/>
         </g>
@@ -74,78 +107,209 @@
           <path d="M59.5 40.5 46.5 59H55L51.5 72.5 65.5 52.5H57Z" fill="url(#boltGrad)"/>
         </g>
       </g>
-      <path d="M119 57Q119.8 62.6 125.5 63.5 119.8 64.4 119 70 118.2 64.4 112.5 63.5 118.2 62.6 119 57Z" fill="#FFD60A"/>
+      <path d="M104 59Q104.8 64.2 110 65 104.8 65.8 104 71 103.2 65.8 98 65 103.2 64.2 104 59Z" fill="#FFD60A"/>
     </g>
 
-    <!-- Version & Platform Eyebrow Pill -->
-    <rect x="152" y="72" width="248" height="32" rx="16" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
-    <circle cx="170" cy="88" r="4" fill="#4F46E5"/>
-    <text x="183" y="92.5" fill="#4338CA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9">VERSION 2.0  ·  ANDROID &amp; WEB</text>
+    <!-- App-style .pill badge -->
+    <rect x="134" y="73" width="212" height="30" rx="15" fill="#007AFF" fill-opacity="0.13"/>
+    <circle cx="151" cy="88" r="4" fill="#007AFF"/>
+    <text x="163" y="92.5" fill="#0066D6" font-size="12" font-weight="600">Version 2.0 · Android &amp; Web</text>
 
-    <!-- Title & Tagline -->
-    <text x="64" y="188" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.6">Flash IQ</text>
-    <text x="64" y="232" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400">Classroom flashcards, adaptive quizzes, and Leitner spaced repetition.</text>
-    <text x="64" y="260" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400">Built for teachers and students — synced in real time across devices.</text>
+    <!-- Large Title & Copy -->
+    <text x="52" y="182" fill="#000000" font-size="56" font-weight="700" letter-spacing="-1.6">Flash IQ</text>
+    <text x="52" y="222" fill="#3C3C43" fill-opacity="0.72" font-size="16.2" font-weight="400">Classroom flashcards, quizzes &amp; Leitner spaced repetition.</text>
+    <text x="52" y="247" fill="#3C3C43" fill-opacity="0.72" font-size="16.2" font-weight="400">Teachers assign decks; students master them everywhere.</text>
 
-    <!-- Feature Pills Row -->
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1E293B">
-      <rect x="64" y="298" width="152" height="34" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
-      <circle cx="81" cy="315" r="4" fill="#007AFF"/>
-      <text x="93" y="319.5">Leitner 5-Box SRS</text>
+    <!-- Authentic iOS .pill capsules -->
+    <g font-size="12" font-weight="600">
+      <rect x="52" y="288" width="138" height="30" rx="15" fill="#007AFF" fill-opacity="0.13"/>
+      <text x="121" y="307" text-anchor="middle" fill="#0066D6">Leitner 5-Box SRS</text>
 
-      <rect x="226" y="298" width="144" height="34" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
-      <circle cx="243" cy="315" r="4" fill="#16A34A"/>
-      <text x="255" y="319.5">Cloud &amp; Offline</text>
+      <rect x="198" y="288" width="152" height="30" rx="15" fill="#34C759" fill-opacity="0.15"/>
+      <text x="274" y="307" text-anchor="middle" fill="#1E8E3E">Cloud &amp; Offline Sync</text>
 
-      <rect x="380" y="298" width="152" height="34" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
-      <circle cx="397" cy="315" r="4" fill="#EA580C"/>
-      <text x="409" y="319.5">Streaks &amp; Quizzes</text>
+      <rect x="358" y="288" width="112" height="30" rx="15" fill="#FF9500" fill-opacity="0.15"/>
+      <text x="414" y="307" text-anchor="middle" fill="#C96A00">Daily Streaks</text>
 
-      <rect x="542" y="298" width="158" height="34" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
-      <circle cx="559" cy="315" r="4" fill="#9333EA"/>
-      <text x="571" y="319.5">CSV &amp; Class Groups</text>
+      <rect x="52" y="326" width="154" height="30" rx="15" fill="#AF52DE" fill-opacity="0.14"/>
+      <text x="129" y="345" text-anchor="middle" fill="#8934B8">Multiple-Choice Quiz</text>
+
+      <rect x="214" y="326" width="158" height="30" rx="15" fill="#5856D6" fill-opacity="0.14"/>
+      <text x="293" y="345" text-anchor="middle" fill="#4644B8">Home-Screen Widget</text>
     </g>
 
-    <!-- Right Showcase: Web Deck Window -->
-    <g>
-      <rect x="748" y="46" width="388" height="236" rx="18" fill="#FFFFFF" fill-opacity="0.95" stroke="#CBD5E1" stroke-width="1.2"/>
-      <line x1="748" y1="84" x2="1136" y2="84" stroke="#E2E8F0" stroke-width="1"/>
-      <circle cx="770" cy="65" r="5" fill="#FF5F57"/>
-      <circle cx="786" cy="65" r="5" fill="#FEBC2E"/>
-      <circle cx="802" cy="65" r="5" fill="#28C840"/>
-      <rect x="876" y="55" width="132" height="20" rx="6" fill="#F1F5F9"/>
-      <text x="942" y="68.5" text-anchor="middle" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500">Flash IQ · Web</text>
-
-      <text x="772" y="112" fill="#2563EB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">CELL BIOLOGY  ·  24 CARDS</text>
-      <rect x="1038" y="98" width="76" height="20" rx="10" fill="#DCFCE7"/>
-      <text x="1076" y="111.5" text-anchor="middle" fill="#15803D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Synced</text>
-
-      <text x="772" y="142" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Which organelle synthesizes ATP?</text>
-      <rect x="772" y="156" width="240" height="6" rx="3" fill="#E2E8F0"/>
-      <rect x="772" y="156" width="188" height="6" rx="3" fill="url(#accentBar)"/>
+    <!-- ==================== RIGHT SHOWCASE: REAL WEB APP (Shell.tsx + Home.tsx) ==================== -->
+    <g filter="url(#webShadow)">
+      <rect x="556" y="28" width="488" height="334" rx="18" fill="#F2F2F7"/>
     </g>
 
-    <!-- Right Showcase: Floating Android Study Card -->
-    <g filter="url(#cardShadow)">
-      <rect x="832" y="174" width="312" height="162" rx="20" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
+    <g clip-path="url(#webWinClip)">
+    <!-- Main canvas (bg: #F2F2F7) -->
+      <rect x="556" y="28" width="488" height="334" fill="#F2F2F7"/>
+
+      <!-- Left Sidebar (sidebar: #E9E9EF) -->
+      <rect x="556" y="28" width="128" height="334" fill="#E9E9EF"/>
+      <line x1="684" y1="28" x2="684" y2="362" stroke="#3C3C43" stroke-opacity="0.22" stroke-width="0.75"/>
+
+      <!-- Window controls -->
+      <circle cx="572" cy="43" r="4" fill="#FF5F57"/>
+      <circle cx="585" cy="43" r="4" fill="#FEBC2E"/>
+      <circle cx="598" cy="43" r="4" fill="#28C840"/>
+
+      <!-- .sidebar-brand -->
+      <rect x="568" y="58" width="20" height="20" rx="5" fill="url(#miniIconBg)"/>
+      <path d="M580.2 61.5 575.2 68.5H578.5L577 74.2 582.5 66.5H579.2Z" fill="#FFFFFF"/>
+      <text x="594" y="72.5" fill="#000000" font-size="11.5" font-weight="600">Flash IQ</text>
+
+      <!-- Active .side-item.active ("Study") -->
+      <rect x="564" y="88" width="112" height="25" rx="7" fill="#007AFF"/>
+      <rect x="573" y="95.5" width="10" height="10" rx="2" stroke="#FFFFFF" stroke-width="1.4"/>
+      <text x="590" y="104.5" fill="#FFFFFF" font-size="10.5" font-weight="600">Study</text>
+
+      <!-- .sidebar-heading ("My Decks") -->
+      <text x="570" y="131" fill="#3C3C43" fill-opacity="0.6" font-size="8.5" font-weight="600">My Decks</text>
+
+      <!-- Deck 1: Cell Biology -->
+      <rect x="569" y="139" width="15" height="15" rx="4" fill="#5856D6"/>
+      <text x="590" y="150" fill="#000000" font-size="9.5" font-weight="500">Cell Biology</text>
+      <text x="672" y="150" text-anchor="end" fill="#3C3C43" fill-opacity="0.6" font-size="8.5">24</text>
+
+      <!-- Deck 2: Organic Chem -->
+      <rect x="569" y="162" width="15" height="15" rx="4" fill="#34C759"/>
+      <text x="590" y="173" fill="#000000" font-size="9.5" font-weight="500">Organic Chem</text>
+      <text x="672" y="173" text-anchor="end" fill="#3C3C43" fill-opacity="0.6" font-size="8.5">18</text>
+
+      <!-- Deck 3: World History -->
+      <rect x="569" y="185" width="15" height="15" rx="4" fill="#FF9500"/>
+      <text x="590" y="196" fill="#000000" font-size="9.5" font-weight="500">World History</text>
+      <text x="672" y="196" text-anchor="end" fill="#3C3C43" fill-opacity="0.6" font-size="8.5">30</text>
+
+      <!-- .sidebar-footer -->
+      <line x1="564" y1="326" x2="676" y2="326" stroke="#3C3C43" stroke-opacity="0.22" stroke-width="0.75"/>
+      <circle cx="577" cy="344" r="9" fill="url(#avatarGrad)"/>
+      <text x="577" y="347.5" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="600">M</text>
+      <text x="591" y="347.5" fill="#000000" font-size="9.5" font-weight="500">MJ Medina</text>
+      <circle cx="668" cy="344" r="4.2" stroke="#3C3C43" stroke-opacity="0.55" stroke-width="1.3"/>
+
+      <!-- Main Page Header -->
+      <text x="702" y="48" fill="#3C3C43" fill-opacity="0.6" font-size="9.5" font-weight="500">Good morning, MJ</text>
+      <text x="702" y="70" fill="#000000" font-size="21" font-weight="700" letter-spacing="-0.5">Study</text>
+
+      <!-- .hero ("DUE TODAY" gradient card + white .hero-btn) -->
+      <rect x="702" y="80" width="324" height="100" rx="16" fill="url(#dueHeroGrad)"/>
+      <text x="718" y="98" fill="#FFFFFF" fill-opacity="0.82" font-size="8.5" font-weight="700" letter-spacing="0.6">DUE TODAY</text>
+      <text x="718" y="119" fill="#FFFFFF" font-size="16" font-weight="700" letter-spacing="-0.3">8 cards to review</text>
+      <text x="718" y="135" fill="#FFFFFF" fill-opacity="0.88" font-size="10">Start with Cell Biology</text>
+      <rect x="718" y="146" width="92" height="24" rx="12" fill="#FFFFFF"/>
+      <text x="764" y="161.5" text-anchor="middle" fill="#004599" font-size="9.5" font-weight="700">Review Now →</text>
+
+      <!-- .stat-grid (4 .stat tiles in #FFFFFF) -->
+      <rect x="702" y="190" width="76" height="52" rx="12" fill="#FFFFFF"/>
+      <circle cx="718" cy="205" r="7.5" stroke="#FF2D55" stroke-opacity="0.18" stroke-width="2.6"/>
+      <path d="M718 197.5 A7.5 7.5 0 1 1 710.9 207.3" stroke="#FF2D55" stroke-width="2.6" stroke-linecap="round"/>
+      <text x="769" y="210" text-anchor="end" fill="#000000" font-size="12.5" font-weight="700">14/20</text>
+      <text x="711" y="232" fill="#3C3C43" fill-opacity="0.6" font-size="8.5" font-weight="600">Today</text>
+
+      <rect x="785" y="190" width="76" height="52" rx="12" fill="#FFFFFF"/>
+      <circle cx="801" cy="205" r="8.5" fill="#FF9500"/>
+      <path d="M801 199.8C803.5 202.2 804.2 204.2 804.2 206C804.2 207.8 802.8 209.2 801 209.2C799.2 209.2 797.8 207.8 797.8 206C797.8 204.6 798.6 203.2 799.5 202.4C799.4 203.5 800.2 204.2 800.8 204.2C800.3 202.6 800.5 201 801 199.8Z" fill="#FFFFFF"/>
+      <text x="852" y="210" text-anchor="end" fill="#000000" font-size="13" font-weight="700">12</text>
+      <text x="794" y="232" fill="#3C3C43" fill-opacity="0.6" font-size="8.5" font-weight="600">Day Streak</text>
+
+      <rect x="868" y="190" width="76" height="52" rx="12" fill="#FFFFFF"/>
+      <circle cx="884" cy="205" r="8.5" fill="#007AFF"/>
+      <circle cx="884" cy="205" r="4.8" stroke="#FFFFFF" stroke-width="1.3"/>
+      <path d="M884 202.5V205.2L886 206.4" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"/>
+      <text x="934" y="210" text-anchor="end" fill="#000000" font-size="13" font-weight="700">8</text>
+      <text x="877" y="232" fill="#3C3C43" fill-opacity="0.6" font-size="8.5" font-weight="600">Due</text>
+
+      <rect x="951" y="190" width="75" height="52" rx="12" fill="#FFFFFF"/>
+      <circle cx="967" cy="205" r="8.5" fill="#34C759"/>
+      <path d="M963.8 205.2L966.2 207.6L970.5 203" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Your Decks Section Header & Deck Tiles -->
+      <text x="702" y="259" fill="#000000" font-size="11.5" font-weight="700">Your Decks</text>
+
+      <!-- Deck Tile 1: Cell Biology -->
+      <rect x="702" y="267" width="156" height="84" rx="13" fill="#FFFFFF"/>
+      <rect x="712" y="276" width="24" height="24" rx="6" fill="#5856D6"/>
+      <rect x="719" y="282" width="10" height="12" rx="2" fill="#FFFFFF" fill-opacity="0.9"/>
+      <rect x="744" y="280" width="38" height="16" rx="8" fill="#007AFF" fill-opacity="0.14"/>
+      <text x="763" y="291" text-anchor="middle" fill="#0066D6" font-size="8" font-weight="700">5 due</text>
+      <circle cx="844" cy="284" r="2.2" fill="#3C3C43" fill-opacity="0.45"/>
+      <line x1="844" y1="286" x2="844" y2="291" stroke="#3C3C43" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+      <text x="712" y="317" fill="#000000" font-size="10.5" font-weight="600">Cell Biology</text>
+      <text x="712" y="330" fill="#3C3C43" fill-opacity="0.6" font-size="8.5">24 cards · 75%</text>
+      <rect x="712" y="339" width="136" height="4" rx="2" fill="#767680" fill-opacity="0.16"/>
+      <rect x="712" y="339" width="102" height="4" rx="2" fill="#34C759"/>
+
+      <!-- Deck Tile 2: Organic Chem -->
+      <rect x="866" y="267" width="156" height="84" rx="13" fill="#FFFFFF"/>
+      <rect x="876" y="276" width="24" height="24" rx="6" fill="#34C759"/>
+      <rect x="883" y="282" width="10" height="12" rx="2" fill="#FFFFFF" fill-opacity="0.9"/>
+      <rect x="908" y="280" width="38" height="16" rx="8" fill="#FF9500" fill-opacity="0.15"/>
+      <text x="927" y="291" text-anchor="middle" fill="#C96A00" font-size="8" font-weight="700">3 due</text>
+      <text x="876" y="317" fill="#000000" font-size="10.5" font-weight="600">Organic Chem</text>
+      <text x="876" y="330" fill="#3C3C43" fill-opacity="0.6" font-size="8.5">18 cards · 60%</text>
+      <rect x="876" y="339" width="136" height="4" rx="2" fill="#767680" fill-opacity="0.16"/>
+      <rect x="876" y="339" width="82" height="4" rx="2" fill="#34C759"/>
     </g>
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
-      <rect x="852" y="192" width="96" height="22" rx="11" fill="#EEF2FF"/>
-      <text x="900" y="206.5" text-anchor="middle" fill="#4338CA" font-size="10.5" font-weight="700" letter-spacing="0.5">DUE TODAY</text>
+    <rect x="556" y="28" width="488" height="334" rx="18" stroke="#3C3C43" stroke-opacity="0.18" stroke-width="1"/>
 
-      <rect x="1034" y="192" width="90" height="22" rx="11" fill="#FEF3C7"/>
-      <text x="1079" y="206.5" text-anchor="middle" fill="#B45309" font-size="10.5" font-weight="700">14d Streak</text>
+    <!-- ==================== OVERLAPPING ANDROID PHONE: REAL STUDY SCREEN ==================== -->
+    <g filter="url(#phoneShadow)">
+      <rect x="962" y="104" width="206" height="292" rx="30" fill="#1C1C1E"/>
+    </g>
+    <rect x="962" y="104" width="206" height="292" rx="30" fill="#1C1C1E" stroke="#3A3A3C" stroke-width="1.2"/>
 
-      <text x="852" y="244" fill="#0F172A" font-size="22" font-weight="800" letter-spacing="-0.4">Mitochondria</text>
-      <text x="852" y="267" fill="#64748B" font-size="12.5" font-weight="400">Converts nutrients into cellular energy (ATP)</text>
+    <g clip-path="url(#phoneClip)">
+      <!-- Phone screen (bg: #F2F2F7) -->
+      <rect x="969" y="111" width="192" height="278" fill="#F2F2F7"/>
 
-      <rect x="852" y="290" width="128" height="30" rx="9" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
-      <text x="916" y="309" text-anchor="middle" fill="#DC2626" font-size="11.5" font-weight="600">← Still learning</text>
+      <!-- Camera punch-hole -->
+      <circle cx="1065" cy="119" r="3" fill="#000000" fill-opacity="0.75"/>
 
-      <rect x="992" y="290" width="132" height="30" rx="9" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1"/>
-      <text x="1058" y="309" text-anchor="middle" fill="#15803D" font-size="11.5" font-weight="700">Know · Box 4 →</text>
+      <!-- .study-top: X close · "3 / 8" · Gold Star -->
+      <path d="M980 132L988 140M988 132L980 140" stroke="#000000" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="1065" y="139.5" text-anchor="middle" fill="#000000" font-size="10.5" font-weight="600">3 / 8</text>
+      <path d="M1146 130.5L1147.9 134.4L1152.2 135L1149.1 138L1149.8 142.3L1146 140.2L1142.2 142.3L1142.9 138L1139.8 135L1144.1 134.4Z" fill="#FFCC00"/>
+
+      <!-- ProgressBar + Counter Pills -->
+      <rect x="981" y="148" width="168" height="3.5" rx="1.75" fill="#767680" fill-opacity="0.16"/>
+      <rect x="981" y="148" width="64" height="3.5" rx="1.75" fill="#007AFF"/>
+
+      <rect x="981" y="157" width="75" height="17" rx="8.5" fill="#FF9500" fill-opacity="0.15"/>
+      <text x="1018.5" y="168.5" text-anchor="middle" fill="#C96A00" font-size="8" font-weight="600">2 still learning</text>
+
+      <rect x="1101" y="157" width="48" height="17" rx="8.5" fill="#34C759" fill-opacity="0.15"/>
+      <text x="1125" y="168.5" text-anchor="middle" fill="#1E8E3E" font-size="8" font-weight="600">5 know</text>
+
+      <!-- Stacked .peek card + .face card (#FFFFFF, rx=20) -->
+      <rect x="990" y="194" width="150" height="132" rx="18" fill="#FFFFFF" fill-opacity="0.72"/>
+      <g filter="url(#faceShadow)">
+        <rect x="981" y="182" width="168" height="136" rx="20" fill="#FFFFFF"/>
+      </g>
+
+      <!-- Card Face Content -->
+      <text x="1065" y="206" text-anchor="middle" fill="#3C3C43" fill-opacity="0.6" font-size="8" font-weight="700" letter-spacing="0.8">TERM</text>
+      <text x="1065" y="246" text-anchor="middle" fill="#000000" font-size="17" font-weight="700" letter-spacing="-0.3">Mitochondria</text>
+      <text x="1065" y="264" text-anchor="middle" fill="#3C3C43" fill-opacity="0.6" font-size="9">Organelle of cellular respiration</text>
+      <text x="1065" y="304" text-anchor="middle" fill="#3C3C43" fill-opacity="0.35" font-size="7.5">Tap to flip · swipe to sort</text>
+
+      <!-- Bottom .controls: Orange X .round · Blue Tinted Flip · Green Check .round -->
+      <circle cx="1010" cy="350" r="17" fill="#FF9500" fill-opacity="0.15"/>
+      <path d="M1005 345L1015 355M1015 345L1005 355" stroke="#FF9500" stroke-width="2" stroke-linecap="round"/>
+
+      <rect x="1036" y="335" width="58" height="30" rx="15" fill="#007AFF" fill-opacity="0.14"/>
+      <text x="1065" y="353.5" text-anchor="middle" fill="#007AFF" font-size="9.5" font-weight="600">↻ Flip</text>
+
+      <circle cx="1120" cy="350" r="17" fill="#34C759" fill-opacity="0.15"/>
+      <path d="M1114.5 350.2L1118.5 354.2L1126 346.5" stroke="#34C759" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Gesture Home Bar -->
+      <rect x="1038" y="381" width="54" height="3" rx="1.5" fill="#000000" fill-opacity="0.28"/>
     </g>
   </g>
 
-  <rect x="2" y="2" width="1196" height="376" rx="26" stroke="#CBD5E1" stroke-opacity="0.7" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="416" rx="26" stroke="#3C3C43" stroke-opacity="0.14" stroke-width="1.5"/>
 </svg>
